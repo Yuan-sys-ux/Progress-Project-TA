@@ -894,7 +894,7 @@ const CheckoutPage = ({
                                 <span className="font-mono font-bold">
                                   88291
                                 </span>{" "}
-                                - Surya Arinaldi (Rp 352.500)
+                                - Daffa <Hebat></Hebat> (Rp 352.500)
                               </p>
                               <p className="text-xs text-blue-800">
                                 •{" "}
